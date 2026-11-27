@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.blend
+*.blend[0-9]*
+/dist/
+/build/
+*.zip
+.env
+.env.*
+.mcp.json
+.mcp.local.json
+CLAUDE.local.md
+.claude/settings.local.json
+.DS_Store
+Thumbs.db
